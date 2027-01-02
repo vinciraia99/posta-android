@@ -19,8 +19,11 @@ Personal email on your own server, in a native Android app.
 
 </div>
 
+> [!IMPORTANT]
+> **Development continues at [andrea1999-wq/posta-android](https://github.com/andrea1999-wq/posta-android).** I work on Posta there now: new versions, fixes and issues are in that repository. This one stays as it is, at version 1.30, and gets no more updates.
+
 > [!NOTE]
-> **This is a modified version of [andrea1999-wq/posta-android](https://github.com/andrea1999-wq/posta-android)**, the original app, by [andrea1999-wq](https://github.com/andrea1999-wq). All credit for the project goes there. This version is maintained separately and is not endorsed by the original author: please report its problems [here](https://github.com/vinciraia99/posta-android/issues), not there.
+> **This is a modified version of [andrea1999-wq/posta-android](https://github.com/andrea1999-wq/posta-android)**, the original app, by [andrea1999-wq](https://github.com/andrea1999-wq). All credit for the project goes there. This version is not endorsed by the original author.
 
 ## Install
 
@@ -130,8 +133,11 @@ La posta personale sul proprio server, in un'app Android nativa.
 
 </div>
 
+> [!IMPORTANT]
+> **Lo sviluppo continua su [andrea1999-wq/posta-android](https://github.com/andrea1999-wq/posta-android).** Ora lavoro a Posta lì: versioni nuove, correzioni e segnalazioni stanno in quella repo. Questa resta com'è, alla versione 1.30, e non riceve più aggiornamenti.
+
 > [!NOTE]
-> **Questa è una versione modificata di [andrea1999-wq/posta-android](https://github.com/andrea1999-wq/posta-android)**, l'app originale, di [andrea1999-wq](https://github.com/andrea1999-wq), a cui va il merito del progetto. È mantenuta a parte e non è approvata dall'autore originale: i suoi problemi si segnalano [qui](https://github.com/vinciraia99/posta-android/issues), non là.
+> **Questa è una versione modificata di [andrea1999-wq/posta-android](https://github.com/andrea1999-wq/posta-android)**, l'app originale, di [andrea1999-wq](https://github.com/andrea1999-wq), a cui va il merito del progetto. Questa versione non è approvata dall'autore originale.
 
 ## Installarla
 
